@@ -6,13 +6,15 @@ export const TOC_ITEMS = [
   { href: '#manual', num: '03', label: 'O manual' },
   { href: '#modulos', num: '04', label: 'Módulos' },
   { href: '#bonus', num: '05', label: 'Bônus' },
-  { href: '#depoimentos', num: '06', label: 'Relatos' },
-  { href: '#oferta', num: '07', label: 'Investimento' },
-  { href: '#faq', num: '08', label: 'Perguntas' },
+  { href: '#sobre', num: '06', label: 'A criadora' },
+  { href: '#depoimentos', num: '07', label: 'Relatos' },
+  { href: '#oferta', num: '08', label: 'Investimento' },
+  { href: '#duvidas', num: '09', label: 'Dúvidas' },
+  { href: '#faq', num: '10', label: 'Perguntas' },
 ]
 
 export const SYMPTOMS = [
-  'As marcas não enxergam o seu perfil, ou você ainda não conseguiu a primeira parceria.',
+  'As marcas não enxergam o seu perfil ou você ainda não conseguiu a primeira parceria.',
   'Você não sabe quanto deveria cobrar por uma colaboração.',
   'As empresas oferecem só permuta em troca do seu trabalho.',
   'Seu conteúdo gera engajamento, mas não gera renda de verdade.',
@@ -99,6 +101,37 @@ export const OFFER_ITEMS = [
 
 export const OFFER_TOTAL = 'R$544'
 export const OFFER_PRICE = '97'
+
+export const OBJECTION_ITEMS = [
+  {
+    q: 'Mas eu tenho poucos seguidores',
+    a: 'Hoje muitas marcas trabalham com microinfluenciadoras, justamente pela proximidade com a audiência.',
+  },
+  {
+    q: 'Eu não sei falar com marcas',
+    a: 'O playbook mostra como abordar empresas de forma profissional.',
+  },
+  {
+    q: 'Eu não sei quanto cobrar',
+    a: 'Você aprenderá os fatores que influenciam valores de parcerias.',
+  },
+  {
+    q: 'Eu não sou famosa',
+    a: 'Influência digital não depende apenas de fama, mas de posicionamento e nicho.',
+  },
+  {
+    q: 'Eu não sei negociar',
+    a: 'Você entenderá como funcionam colaborações e acordos com marcas.',
+  },
+  {
+    q: 'Talvez eu ainda não esteja pronta',
+    a: 'Se você já cria conteúdo, já pode começar a estruturar seu perfil profissionalmente.',
+  },
+  {
+    q: 'Não quero parecer forçada vendendo coisas',
+    a: 'O material mostra como criar parcerias autênticas e alinhadas ao seu conteúdo.',
+  },
+]
 
 export const FAQ_ITEMS = [
   {

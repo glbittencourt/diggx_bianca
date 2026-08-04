@@ -6,7 +6,7 @@ export default function Testimonials() {
     <section className="section" id="depoimentos">
       <div className="wrap">
         <div className="section-head">
-          <span className="eyebrow">Capítulo 06</span>
+          <span className="eyebrow">Capítulo 07</span>
           <h2>Criadoras reais, mudanças reais</h2>
         </div>
         <div className="testi-grid">

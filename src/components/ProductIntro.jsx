@@ -1,10 +1,12 @@
+import ImageSlot from './ImageSlot'
+
 export default function ProductIntro() {
   return (
     <section className="section" id="manual">
       <div className="wrap product-band">
         <div className="product-mock">
           <span className="product-tag">O manual</span>
-          {/* IMG: mockup do e-book / manual em dispositivo (celular ou tablet) mostrando a capa */}
+          <ImageSlot imageSrc="/images/manual-mockup.jpg" alt="Criadora de conteúdo aplicando a estratégia do manual" />
         </div>
         <div>
           <span className="eyebrow">Capítulo 03</span>
@@ -12,8 +14,9 @@ export default function ProductIntro() {
             Um guia estratégico, direto ao ponto.
           </h2>
           <p style={{ color: 'var(--paper-soft)', fontSize: 17, marginBottom: 24 }}>
-            Não é um curso longo. Não é teoria. É um manual prático que mostra como estruturar seu perfil para gerar
-            oportunidades reais — e evoluir isso para uma renda mais consistente e previsível.
+            Para criadoras que querem transformar seus perfis em algo mais profissional e monetizável. Nele, você
+            entenderá como estruturar sua presença digital para gerar oportunidades com marcas, explorar diferentes
+            formas de monetização e construir uma fonte de renda cada vez mais consistente ao longo do tempo.
           </p>
           <div className="product-not"><span className="x">×</span> Não é sobre truques virais</div>
           <div className="product-not"><span className="x">×</span> Não é sobre depender do algoritmo</div>

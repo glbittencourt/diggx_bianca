@@ -6,7 +6,7 @@ export default function Offer() {
     <section className="section" id="oferta">
       <div className="wrap">
         <div className="offer on-light">
-          <span className="eyebrow">Capítulo 07 — Investimento</span>
+          <span className="eyebrow">Capítulo 08 — Investimento</span>
           <div className="offer-grid">
             <div>
               <h2 style={{ fontSize: 'clamp(24px,3.2vw,32px)', maxWidth: 480 }}>
@@ -25,6 +25,7 @@ export default function Offer() {
             <div className="offer-price-box">
               <p className="from">{OFFER_TOTAL}</p>
               <p className="price"><sup>R$</sup>{OFFER_PRICE}</p>
+              <p className="offer-note">Valor bem menor do que uma única parceria simples com uma marca</p>
               <p className="terms">Pagamento único · Acesso imediato</p>
               <div className="offer-cta">
                 <Button>Garantir meu acesso</Button>

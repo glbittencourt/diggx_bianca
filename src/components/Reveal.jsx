@@ -7,13 +7,12 @@ export default function Reveal() {
           <h2>O mercado de influenciadoras não está saturado.</h2>
         </div>
         <p className="reveal-quote">
-          Ele é <strong>estruturado</strong>. <span className="not">Não é sobre sorte.</span> Existe uma lógica por
-          trás de como marcas escolhem criadoras — e quando você não entende essa lógica, continua invisível dentro
-          do mercado.
+          Ele é <strong>estruturado</strong>. Existe uma lógica por trás de como marcas escolhem criadoras.{' '}
+          <span className="weak">— e quando você não entende essa lógica, você fica invisível no mercado.</span>
         </p>
         <p className="reveal-foot">
           Marcas pagam quem comunica valor com clareza, entende o lado de negócios da influência e sabe estruturar
-          oportunidades. Isso não depende do tamanho do seu perfil hoje — depende de estratégia.
+          oportunidades. Isso não depende do tamanho do seu perfil hoje — depende de <strong className="accent-word">estratégia</strong>.
         </p>
       </div>
     </section>

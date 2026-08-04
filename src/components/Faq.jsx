@@ -1,7 +1,12 @@
 import { useRef, useState } from 'react'
 import { FAQ_ITEMS } from '../data/content'
 
-export default function Faq() {
+export default function Faq({
+  items = FAQ_ITEMS,
+  id = 'faq',
+  eyebrow = 'Capítulo 10',
+  title = 'Perguntas frequentes',
+}) {
   const [openIndex, setOpenIndex] = useState(null)
   const answerRefs = useRef([])
 
@@ -10,14 +15,14 @@ export default function Faq() {
   }
 
   return (
-    <section className="section" id="faq">
+    <section className="section" id={id}>
       <div className="wrap" style={{ maxWidth: 820 }}>
         <div className="section-head">
-          <span className="eyebrow">Capítulo 08</span>
-          <h2>Perguntas frequentes</h2>
+          <span className="eyebrow">{eyebrow}</span>
+          <h2>{title}</h2>
         </div>
         <div className="faq-list">
-          {FAQ_ITEMS.map((item, i) => {
+          {items.map((item, i) => {
             const isOpen = openIndex === i
             return (
               <div className={`faq-item${isOpen ? ' open' : ''}`} key={item.q}>

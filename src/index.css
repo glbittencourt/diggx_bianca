@@ -253,12 +253,13 @@ p{margin:0;}
   padding-left:28px;
   margin:44px 0;
 }
-.reveal-quote .not{color:rgba(251,245,239,0.4); text-decoration:line-through; font-style:normal;}
+.reveal-quote .weak{color:rgba(251,245,239,0.4); font-style:normal; font-size:0.62em;}
 .reveal-foot{
   color:rgba(251,245,239,0.7);
   max-width:600px;
   font-size:17px;
 }
+.accent-word{color:var(--gold); font-weight:700; font-style:normal;}
 
 /* ============ APRESENTAÇÃO PRODUTO ============ */
 .product-band{
@@ -274,12 +275,19 @@ p{margin:0;}
   border-radius:6px;
   border:1px solid var(--line);
   position:relative;
+  overflow:hidden;
   box-shadow:0 30px 60px -30px rgba(46,20,32,0.35);
 }
+.product-mock:has(.img-slot)::before{content:none;}
 .product-mock::before{
   content:"";
   position:absolute; inset:14px;
   border:1px dashed rgba(36,19,24,0.25);
+}
+.product-mock .img-slot{
+  position:absolute; inset:0;
+  width:100%; height:100%;
+  object-fit:cover;
 }
 .product-tag{
   position:absolute; top:-14px; left:24px;
@@ -320,6 +328,10 @@ p{margin:0;}
 @media(max-width:760px){.peek-grid{grid-template-columns:1fr 1fr;}}
 .peek-item .img-slot{aspect-ratio:3/4; width:100%; object-fit:cover; background:linear-gradient(160deg,var(--paper-2),var(--blush)); border-radius:4px; border:1px solid var(--line);}
 .peek-item p{margin-top:10px; font-family:var(--mono); font-size:11px; color:var(--paper-soft); text-transform:uppercase; letter-spacing:0.04em;}
+
+/* ============ SOBRE A CRIADORA ============ */
+.about-text{display:flex; flex-direction:column; gap:18px; margin-bottom:44px;}
+.about-text p{color:var(--paper-soft); font-size:16.5px; line-height:1.7;}
 
 /* ============ BÔNUS ============ */
 .bonus-grid{
@@ -405,7 +417,9 @@ p{margin:0;}
 .offer-price-box .from{font-family:var(--mono); font-size:13px; color:var(--ink-soft); text-decoration:line-through;}
 .offer-price-box .price{font-family:var(--serif); font-size:56px; color:var(--coral-dk); line-height:1;}
 .offer-price-box .price sup{font-size:22px; margin-right:2px; font-family:var(--sans);}
-.offer-price-box .terms{font-size:12.5px; color:var(--ink-soft); margin-top:6px;}
+.offer-price-box .offer-note{font-size:13px; font-style:italic; color:var(--ink-soft); margin-top:4px; max-width:220px; margin-left:auto;}
+.offer-price-box .terms{font-size:12.5px; color:var(--ink-soft); margin-top:10px;}
+@media(max-width:760px){.offer-price-box .offer-note{margin-left:0;}}
 @media(max-width:760px){.offer-price-box{text-align:left; margin-top:8px;}}
 .offer-cta{margin-top:28px;}
 
